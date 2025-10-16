@@ -1,0 +1,20 @@
+#  1.2
+---
+authors: 
+  -
+    family-names: Bhargav
+    given-names: Sarthak
+  -
+    family-names: Gaurav
+    given-names: Nishant
+
+    family-names: Chaubey
+    given-names: Divya
+  
+cff-version: "1.1.0"
+date-released: 17-09-2025
+message: "If you use this software, please cite it using these metadata."
+repository-code: "https:"
+title: Blockchain Voting
+version: "v1.0"
+...
